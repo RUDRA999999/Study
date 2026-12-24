@@ -1,0 +1,6 @@
+{
+  "name": "जनसेवा",
+  "description": "ग्रामीण उत्तर प्रदेश विधानसभा जनसंपर्क, डिजिटल सदस्यता कार्ड एवं 387 बूथ प्रबंधन ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
